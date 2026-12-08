@@ -1,1 +1,3 @@
-# design-system-com-tailwind
+# Parte 4 – Reflexão
+
+O Tailwind CSS facilita a componentização no React porque permite estilizar os componentes diretamente no JSX, agilizando o desenvolvimento e mantendo os estilos próximos da estrutura do componente. Também oferece classes utilitárias prontas, reduz a necessidade de criar vários arquivos CSS e facilita a padronização visual. Como desvantagens, o excesso de classes pode deixar o JSX extenso e difícil de ler, além de exigir familiaridade com as classes do framework. Em projetos maiores, é importante organizar e reutilizar os estilos para manter o código claro.
